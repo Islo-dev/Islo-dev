@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Islo 👋
 
-<!--
-**Islo-dev/Islo-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer building web applications and leveling up in Cloud infrastructure.
+Currently exploring Linux, and learning how to deploy and host apps on Azure and AWS.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🌐 Full-stack web development
+- ☁️ Cloud (Azure & AWS)
+- 🐧 Linux navigation & server management
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A bit about me
+When I'm not building apps — I'm watching anime, going for walks, or out on a bike ride.
+Simple person. Consistent effort. 🙂
+
+## Connect with me
+- [GitHub](https://github.com/Islo_dev)
+- 
